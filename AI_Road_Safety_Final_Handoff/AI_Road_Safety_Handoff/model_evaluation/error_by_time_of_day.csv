@@ -1,0 +1,5 @@
+time_of_day,Records,Accuracy,Injury recall
+Night (0-5),2204,0.66,0.073
+Morning (6-11),3897,0.629,0.044
+Afternoon (12-17),4927,0.523,0.517
+Evening (18-23),3685,0.533,0.691

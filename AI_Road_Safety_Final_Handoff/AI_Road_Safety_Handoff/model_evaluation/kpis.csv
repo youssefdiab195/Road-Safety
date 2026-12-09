@@ -1,0 +1,7 @@
+KPI,Target,Result (validation),Met
+Macro F1 above the majority baseline,> 0.2503,0.3627,Yes
+Balanced accuracy above chance (3 classes),> 0.3333,0.3633,Yes
+High level has a higher injury rate than Low,>= 1.25 x,1.36 x,Yes
+Fatal crashes detected (recall for class 2),> 0,0.00,No
+Prediction time per report,< 1 s,54 ms per single report,Yes
+All automated model checks pass,100%,88%,No

@@ -1,0 +1,9 @@
+Test,Result,Note
+Probabilities are valid,PASS,"all rows sum to 1, values between 0 and 1"
+"Predictions are only class 0, 1 or 2",PASS,"predicted classes: [0, 1, 2]"
+A single record can be predicted,PASS,predicted class 0
+Same input gives the same output,FAIL,same input gives the same output
+Missing values are handled,PASS,works with missing weather and borough values
+A missing input column is rejected,PASS,a missing input column is rejected with an error
+Levels are only Low / Medium / High,PASS,"levels found: ['High', 'Low', 'Medium']"
+A single report is predicted in under 1 second,PASS,54 ms per single report

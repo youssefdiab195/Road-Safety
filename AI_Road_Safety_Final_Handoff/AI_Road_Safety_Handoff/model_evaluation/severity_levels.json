@@ -1,0 +1,6 @@
+{
+  "rule": "risk = P(class 1) + P(class 2); Low if risk < cut_low; High if risk >= cut_high; otherwise Medium",
+  "cut_low": 0.47587716933182767,
+  "cut_high": 0.5207259695798238,
+  "chosen_on": "validation set (tertiles of risk)"
+}
